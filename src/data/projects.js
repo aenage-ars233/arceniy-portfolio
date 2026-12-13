@@ -17,7 +17,9 @@ import keksobooking from "../assets/keksobooking.png";
 import farmerProducts from "../assets/farmer-products.png";
 import catcafe from "../assets/catcafe.png";
 import bigTrip from "../assets/big-trip.png";
+import taskmanager from "../assets/taskmanager.png";
 import sixCities from "../assets/six-cities.png";
+import aiShop from "../assets/ai-shop.png";
 
 export const projects = {
   special: [
@@ -42,6 +44,13 @@ export const projects = {
       ],
       link: 'https://aenage-ars233.github.io/spreent-academy/',
     },
+    {
+      image: aiShop,
+      name: 'AI-Магазин',
+      description: 'Интернет-магазин в стиле Ozon, сгенерированный с помощью ИИ.',
+      properties: [],
+      link: 'https://ai-shop2026.netlify.app/',
+    }
   ],
   start: [
     {
@@ -171,6 +180,12 @@ export const projects = {
       name: 'Большое путешествие',
       description: 'Современный сервис для настоящих путешественников. Сервис помогает детально спланировать маршрут поездки, рассчитать стоимость путешествия и получить информацию о достопримечательностях. Минималистичный интерфейс не даст повода отвлечься и сфокусирует внимание на планировании путешествия.',
       link: 'https://big-trip2026.netlify.app/',
+    },
+    {
+      image: taskmanager,
+      name: 'Менеджер задач',
+      description: '«Менеджер задач» помогает пользователю организовывать и контролировать выполнение задач. Минималистичный интерфейс приложения не позволит пользователю отвлекаться по пустякам и сфокусирует внимание на главном — задачах.',
+      link: 'https://arceniy-taskmanager.netlify.app/',
     }
   ],
   js3: [

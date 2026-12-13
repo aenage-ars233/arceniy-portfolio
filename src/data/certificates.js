@@ -3,6 +3,7 @@ import certificateReactComponents from '../assets/certificate-react-components.p
 import certificateCms from "../assets/certificate-cms.png";
 import certificateJs2 from "../assets/certificate-js2.png";
 import certificateReact from "../assets/certificate-react.png";
+import certificateAi from "../assets/certificate-ai.png";
 
 export const certificates = [
   {
@@ -24,5 +25,9 @@ export const certificates = [
   {
     image: certificateReact,
     alt: 'React. Разработка сложных клиентских приложений',
+  },
+  {
+    image: certificateAi,
+    alt: 'Разработка с AI-агентами: инженерный подход',
   }
 ];
