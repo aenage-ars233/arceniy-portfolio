@@ -28,6 +28,7 @@ export const NavigationList = styled.ul`
   border-top: 1px solid #F0EBFF;
   display: flex;
   flex-direction: column;
+  background-color: white;
 
   @media (min-width: 768px) {
     border: none;
